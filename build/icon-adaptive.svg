@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>OpenJarvis adaptive mark</title>
+  <defs>
+    <linearGradient id="mark" x1="260" y1="220" x2="780" y2="820" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a8ffe0"/>
+      <stop offset="1" stop-color="#35dcaa"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(512 512) scale(0.66) translate(-512 -512)">
+    <circle cx="512" cy="512" r="302" fill="none" stroke="url(#mark)" stroke-opacity=".28" stroke-width="24" stroke-dasharray="1500 397" stroke-linecap="round" transform="rotate(-38 512 512)"/>
+    <path d="M612 246 L612 576 C612 686 542 758 444 758 C366 758 304 716 262 656" fill="none" stroke="url(#mark)" stroke-linecap="round" stroke-linejoin="round" stroke-width="78"/>
+    <circle cx="766" cy="306" r="36" fill="url(#mark)"/>
+    <circle cx="252" cy="748" r="16" fill="url(#mark)" fill-opacity=".55"/>
+  </g>
+</svg>
